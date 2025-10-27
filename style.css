@@ -1,0 +1,104 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    background-color: #d12c2c;
+    color: white;
+    padding: 15px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+main {
+    width: 100%;
+    max-width: 800px;
+    margin-top: 20px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.search-section {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#pokemon-name {
+    padding: 10px;
+    width: 70%;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#search-button {
+    padding: 10px 20px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+    #search-button:hover {
+        background-color: #2980b9;
+    }
+
+.result-section {
+    min-height: 200px;
+    padding: 10px;
+    border-top: 2px solid #eee;
+}
+
+#result-container h2 {
+    color: #34495e;
+    border-bottom: 2px solid #34495e;
+    padding-bottom: 5px;
+}
+
+.pokemon-card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+    .pokemon-card .types span {
+        display: inline-block;
+        padding: 5px 10px;
+        margin: 0 5px;
+        border-radius: 5px;
+        color: white;
+    }
+
+.type-grass {
+    background-color: #78c850;
+}
+
+.type-poison {
+    background-color: #a040a0;
+}
+
+.type-fire {
+    background-color: #f08030;
+}
+/* ... 나머지 타입별 색상도 추가해야함 ... */
+
+.weaknesses, .resistances {
+    margin-top: 10px;
+}
+
+    .weaknesses h3, .resistances h3 {
+        margin: 5px 0;
+    }
